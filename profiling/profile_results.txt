@@ -1,0 +1,25 @@
+         800527 function calls in 0.221 seconds
+
+   Ordered by: cumulative time
+   List reduced from 19 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       20    0.011    0.001    0.221    0.011 /home/claude/repo/debug/closure_1_fixed.py:142(process)
+       20    0.080    0.004    0.194    0.010 /home/claude/repo/debug/closure_1_fixed.py:40(word_filter)
+   800080    0.056    0.000    0.056    0.000 {built-in method builtins.len}
+       40    0.044    0.001    0.044    0.001 {method 'split' of 'str' objects}
+       40    0.017    0.000    0.017    0.000 {method 'join' of 'str' objects}
+       20    0.000    0.000    0.013    0.001 /home/claude/repo/debug/closure_1_fixed.py:21(replacer)
+       20    0.012    0.001    0.012    0.001 {method 'replace' of 'str' objects}
+       20    0.000    0.000    0.004    0.000 /home/claude/repo/debug/closure_1_fixed.py:30(prefix_adder)
+       40    0.001    0.000    0.001    0.000 /home/claude/repo/debug/closure_1_fixed.py:33(<genexpr>)
+       80    0.000    0.000    0.000    0.000 /usr/lib/python3.12/logging/__init__.py:1517(debug)
+
+
+
+Функция                        1000 вызовов, сек
+replacer                                  0.0007
+prefix_adder                              0.0014
+word_filter                               0.0022
+pipeline(3)                               0.0043
+TextProcessor.process                     0.0039
