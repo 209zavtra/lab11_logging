@@ -25,8 +25,8 @@ Python 3.12; вход — текст ~6000 строк (`SAMPLE_TEXT * 2000`), к
 | `TextProcessor.process` | 0.0039 |
 
 ## 3. Сравнение режимов проекта ЛР 10 (process / analyze / stats)
-> ⚠ Заполнить цифрами из своего проекта ЛР 10:
-> `python -m cProfile -s cumulative main.py -i data/books.json --mode process` (затем `--mode analyze`, `--mode stats`),
+> ⚠️ Заполнить цифрами из своего проекта ЛР 10:
+> python -m cProfile -s cumulative main.py -i data/books.json --mode process (затем --mode analyze, --mode stats),
 > выписать «function calls … in X seconds» для каждого режима в таблицу.
 
 | Режим | Время, с | Вызовов функций |
